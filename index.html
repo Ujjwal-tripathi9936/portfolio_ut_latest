@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ujjwal Tripathi, senior software engineer and full-stack developer building CRM, AI automation and laboratory software.">
+<meta name="theme-color" content="#111210">
+<title>Ujjwal Tripathi — Full-stack Developer</title>
+<style>
+:root{color-scheme:dark;--bg:#111210;--raised:#1a1c17;--ink:#f6f4e9;--muted:#b6b9aa;--lime:#ddfa72;--line:#383c31}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:5px}button{font:inherit}p{margin:0 0 1em;color:var(--muted)}h1,h2,h3{line-height:.99;margin:0;letter-spacing:-.07em}h2{font-size:clamp(44px,7vw,86px)}h3{font-size:clamp(26px,4vw,45px);letter-spacing:-.055em}section{scroll-margin-top:95px}.wrap{width:min(1220px,calc(100% - 88px));margin:auto}.mono,.label{font:600 11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.15em}.label{color:var(--lime);display:block;margin-bottom:17px}.skip{position:fixed;left:12px;top:-100px;z-index:10;background:var(--lime);color:#111;padding:10px}.skip:focus{top:10px}
+header{position:sticky;top:0;z-index:5;background:#111210ee;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-size:20px;font-weight:850;letter-spacing:-.07em}.brand span{color:var(--lime)}nav{display:flex;gap:32px;font-size:14px;color:var(--muted)}nav a:hover,.text-link:hover{color:var(--lime)}.button{display:inline-flex;align-items:center;justify-content:center;gap:13px;border:1px solid var(--line);padding:11px 18px;border-radius:100px;font-size:14px;font-weight:700;transition:background .2s,color .2s}.button:hover,.primary{background:var(--lime);color:#151810}.primary:hover{background:#f3ffba}
+.hero{min-height:650px;display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:center;padding-block:64px}.hero h1{font-size:clamp(64px,9.3vw,139px);font-weight:780;line-height:.85}.hero h1 span{display:block;color:var(--lime);font-family:Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.085em}.hero p{font-size:clamp(16px,1.6vw,20px);max-width:460px;margin:30px 0 24px}.actions{display:flex;flex-wrap:wrap;gap:12px}.hero-art{position:relative;isolation:isolate;overflow:hidden;min-height:470px;border-radius:22px;border:1px solid #424933;background:radial-gradient(ellipse at var(--x,56%) var(--y,46%),#2d3922,#151913 66%);display:grid;place-items:center}.hero-art::before,.grid-art::before{content:"";position:absolute;inset:0;background:linear-gradient(#d9f98a13 1px,transparent 1px),linear-gradient(90deg,#d9f98a13 1px,transparent 1px);background-size:27px 27px;z-index:-1}.orb{width:68%;aspect-ratio:1;border-radius:50%;position:relative;display:grid;place-items:center;transform:rotate(-20deg);background:repeating-radial-gradient(ellipse at 43% 39%,#e4ffa9 0 1px,#577038 2px,#1f3014 4px,transparent 6px,transparent 10px),radial-gradient(ellipse at 35% 25%,#abc65c,#253d19 52%,#101810 73%);box-shadow:0 0 66px #b8ef482c,inset -20px -18px 50px #11170c;animation:float 7s ease-in-out infinite}.orb::before,.orb::after{content:"";position:absolute;width:137%;height:41%;border-radius:50%;border:1px solid #d5f98abb;transform:rotate(32deg);box-shadow:0 0 18px #d5f98738}.orb::after{transform:rotate(-41deg);border-color:#dcf5a16b}.orb b{font:italic clamp(52px,10vw,145px)/1 Georgia,serif;letter-spacing:-.15em;color:#f4ffd8;text-shadow:0 5px 20px #11170c;transform:rotate(20deg);padding-right:.16em}.art-tag{position:absolute;left:20px;bottom:18px;color:var(--lime)}.art-star{position:absolute;right:22px;top:14px;font-size:32px;color:var(--lime)}@keyframes float{50%{transform:translateY(-12px) rotate(-16deg)}}
+.rail{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding:19px 0;border-block:1px solid var(--line);color:var(--muted)}.section{padding:90px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}.heading p{max-width:320px;margin:0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{overflow:hidden;border-radius:18px;border:1px solid var(--line);background:var(--raised);transition:border-color .25s,transform .25s}.card:hover{border-color:#82974c;transform:translateY(-4px)}.featured{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.1fr}.card-copy{padding:30px}.card-copy p{margin:14px 0 20px}.card-copy a{font-weight:700;color:var(--lime)}.pills{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.pills span{font-size:12px;padding:4px 9px;border:1px solid #495140;border-radius:100px;color:var(--muted)}.grid-art{isolation:isolate;position:relative;display:grid;place-items:center;overflow:hidden;background:#222c19;min-height:190px;padding:26px 18px}.feature-art{min-height:300px}.mini-ui{width:min(100%,390px);background:#141810;border:1px solid #677d49;border-radius:13px;padding:17px;box-shadow:0 17px 40px #10150d80}.mini-ui .mono{color:var(--lime)}.pipeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}.pipeline div,.nodes span{padding:8px;border:1px solid #4c5e3c;border-radius:6px;font-size:11px;background:#222b1c}.pipeline i{display:block;height:6px;border-radius:4px;background:#aecd62;margin-top:10px}.pipeline i:nth-child(2){width:65%;background:#66784a}.nodes{display:flex;align-items:center;gap:8px;color:#e8faca}.violet{background:#292236}.violet .nodes span{background:#332a42;border-color:#615276}.timeline{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;border-top:1px solid var(--line)}.role{padding:21px 0;border-bottom:1px solid var(--line)}.role h3{font-size:27px}.role .mono{display:block;color:var(--lime);margin-bottom:9px}.role p{margin:9px 0 0}.contact{background:var(--lime);color:#171b12;padding:64px 0}.contact .label,.contact p{color:#36431d}.contact a:hover{text-decoration:underline}.contact h2{margin-bottom:20px}.contact .actions a{border-color:#758442}.contact .actions a:hover{background:#171b12;color:var(--lime);text-decoration:none}footer .nav{min-height:65px}footer p{margin:0}
+@media(max-width:850px){.wrap{width:calc(100% - 44px)}.hero{min-height:auto;padding-block:52px;gap:24px}.hero-art{min-height:340px}.section{padding:65px 0}.timeline{gap:30px}}
+@media(max-width:650px){.wrap{width:calc(100% - 32px)}.nav{min-height:61px}nav{gap:14px;font-size:12px}.nav .button{padding:6px 10px;font-size:12px}.hero,.cards,.featured,.timeline{grid-template-columns:1fr}.hero{padding-block:45px 25px}.hero-art{min-height:300px}.orb{width:min(64%,245px)}.heading{display:block}.heading p{margin-top:14px}.section{padding:52px 0}.card-copy{padding:23px}.feature-art{min-height:210px}.timeline{gap:20px}.contact{padding:45px 0}}
+@media(max-width:360px){nav{gap:7px}.brand{font-size:17px}.hero h1{font-size:59px}.nodes{gap:4px}.nodes span{padding:5px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav">
+  <a class="brand" href="#top" aria-label="Ujjwal Tripathi, home">UT<span>.</span></a>
+  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <a class="button" href="Ujjwal_Tripathi_Resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a>
+</div></header>
+<main id="main">
+  <section class="wrap hero" aria-labelledby="name">
+    <div>
+      <span class="label">Senior Software Engineer / Full-stack Developer</span>
+      <h1 id="name">Ujjwal <span>Tripathi</span></h1>
+      <p>I build business software across the stack, from CRM dashboards and WhatsApp workflows to AI agents and laboratory systems.</p>
+      <div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a><a class="button" href="mailto:ut9936514977@gmail.com">Email me <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="art-star">✳</span><div class="orb"><b>UT</b></div>
+      <span class="art-tag mono">Design / Development</span>
+    </div>
+  </section>
+  <div class="wrap rail mono" aria-label="Core tools"><span>React / Next.js</span><span>Python / FastAPI</span><span>Node.js / Express</span><span>PostgreSQL / MySQL</span></div>
+  <section class="wrap section" id="work">
+    <div class="heading"><h2>Selected work.</h2><p>CRM, automation and laboratory software at AARGGV Technology, plus earlier projects for MiClient and Honda.</p></div>
+    <div class="cards">
+      <article class="card featured">
+        <div class="card-copy"><span class="label">CRM &amp; Business Operations</span><h3>10xDeals CRM</h3><p>I develop the CRM across the stack, including deals and proposals, invoicing, order management, inventory, reporting and template tools.</p><div class="pills"><span>React</span><span>FastAPI</span><span>PostgreSQL</span></div><a class="text-link" href="https://10xdeals.ai/">Visit 10xDeals ↗</a></div>
+        <div class="grid-art feature-art" aria-hidden="true"><div class="mini-ui"><span class="mono">10xDeals / Deal pipeline</span><div class="pipeline"><div>Enquiry<i></i><i></i></div><div>Proposal<i></i><i></i></div><div>Order<i></i><i></i></div></div></div></div>
+      </article>
+      <article class="card">
+        <div class="grid-art" aria-hidden="true"><div class="nodes"><span>Message</span> → <span>Workflow</span> → <span>Reply</span></div></div>
+        <div class="card-copy"><span class="label">Messaging Automation</span><h3>WhatsApp Workflow Builder</h3><p>Implemented a visual chatbot builder with configurable steps, interactive replies, attachments and workflow version history.</p></div>
+      </article>
+      <article class="card">
+        <div class="grid-art violet" aria-hidden="true"><div class="nodes"><span>Question</span> → <span>CRM tools</span> → <span>Results</span></div></div>
+        <div class="card-copy"><span class="label">AI Integration</span><h3>10xDeals AI Agent</h3><p>Built a conversational AI agent with tools for looking up products, clients, purchase orders, proposals and sales orders, and generating CSV reports.</p></div>
+      </article>
+      <article class="card featured">
+        <div class="card-copy"><span class="label">Laboratory Information Management</span><h3>LIMS &amp; Medicity LIMS</h3><p>I develop and maintain laboratory information management software and support the Medicity LIMS application.</p></div>
+        <div class="grid-art violet" aria-hidden="true"><div class="nodes"><span>Samples</span> → <span>Lab workflow</span> → <span>Reports</span></div></div>
+      </article>
+      <article class="card featured">
+        <div class="card-copy">
+          <span class="label">MiClient · Backend &amp; Billing</span>
+          <h3>MiClient Backend &amp; Invoicing</h3>
+          <p>Built and maintained Node.js and Express APIs backed by MySQL. Developed the invoicing workflow and worked on third-party API integrations, SQL query optimization, JWT authentication, and role-based access.</p>
+          <div class="pills"><span>Node.js</span><span>Express</span><span>MySQL</span><span>REST APIs</span></div>
+        </div>
+        <div class="grid-art feature-art" aria-hidden="true"><div class="mini-ui"><span class="mono">MiClient / Invoicing</span><div class="pipeline"><div>Request<i></i><i></i></div><div>API<i></i><i></i></div><div>Invoice<i></i><i></i></div></div></div></div>
+      </article>
+      <article class="card">
+        <div class="grid-art violet" aria-hidden="true"><div class="mini-ui"><span class="mono">MiClient / Public website</span><div class="pipeline"><div>Navigation<i></i></div><div>Content<i></i></div><div>Layouts<i></i></div></div></div></div>
+        <div class="card-copy"><span class="label">MiClient · Frontend</span><h3>MiClient Website Revamp</h3><p>Independently redesigned and rebuilt MiClient’s official website in Next.js, delivering responsive layouts for the public-facing site.</p><div class="pills"><span>Next.js</span><span>React</span><span>Responsive UI</span></div></div>
+      </article>
+      <article class="card">
+        <div class="grid-art" aria-hidden="true"><div class="mini-ui"><span class="mono">Honda / DVR</span><div class="pipeline"><div><i></i><i></i></div><div><i></i><i></i></div><div><i></i><i></i></div></div></div></div>
+        <div class="card-copy"><span class="label">Honda · Client Project</span><h3>Honda DVR Project</h3><p>Worked on software development for Honda’s DVR project.</p></div>
+      </article>
+    </div>
+  </section>
+  <section class="wrap section timeline" id="experience">
+    <div><span class="label">Career</span><h2>Experience.</h2></div>
+    <div>
+      <article class="role"><span class="mono">6 Feb 2026 – Present</span><h3>Senior Software Engineer · AARGGV Technology</h3><p>Full-stack product development for 10xDeals CRM, WhatsApp automation, AI tools and LIMS.</p></article>
+      <article class="role"><span class="mono">Apr 2025 – Dec 2025</span><h3>Freelance Full-stack Developer</h3><p>Built a Next.js client website and an admin dashboard for content, employees and holidays.</p></article>
+      <article class="role"><span class="mono">May 2023 – Mar 2025</span><h3>Software Developer · MiClient</h3><p>Built backend APIs and the invoicing workflow, developed React and Next.js interfaces, and implemented role-based access. Independently revamped MiClient’s official website in Next.js.</p></article>
+      <article class="role"><span class="mono">Jun 2022 – May 2023</span><h3>Full-stack Developer · Manthan IT Solutions</h3><p>Developed REST APIs, MySQL-backed applications and enterprise admin dashboards.</p></article>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap"><span class="label">Get in touch</span><h2>Let’s talk.</h2><p>Have a product, role or project in mind? Drop me a message.</p><div class="actions"><a class="button" href="mailto:ut9936514977@gmail.com">Email me ↗</a><a class="button" href="https://www.linkedin.com/in/ujjwal-tripathi-08b26b32a/">LinkedIn ↗</a><a class="button" href="Ujjwal_Tripathi_Resume.pdf" download>Download résumé ↓</a></div></div>
+  </section>
+</main>
+<footer><div class="wrap nav"><p class="mono">Ujjwal Tripathi</p><a class="text-link mono" href="#top">Back to top ↑</a></div></footer>
+<script>
+  const artwork = document.querySelector('.hero-art');
+  const motion = window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)');
+  artwork.addEventListener('pointermove', (event) => {
+    if (!motion.matches) return;
+    const bounds = artwork.getBoundingClientRect();
+    artwork.style.setProperty('--x', ((event.clientX - bounds.left) / bounds.width) * 100 + '%');
+    artwork.style.setProperty('--y', ((event.clientY - bounds.top) / bounds.height) * 100 + '%');
+  });
+  artwork.addEventListener('pointerleave', () => {
+    artwork.style.removeProperty('--x');
+    artwork.style.removeProperty('--y');
+  });
+</script>
+</body>
+</html>
